@@ -6,6 +6,8 @@
 @source "../**/*.js";
 @source inline("bg-blue-{100,200,300,400,500,600,700,800,900}");
 
+
+
 @theme {
     --color-blue-base: #7988FD;
     --color-blue-100: #E4E8FE;
