@@ -1,6 +1,6 @@
 <?php
 
-namespace App\View\Components;
+namespace App\View\Components\Form;
 
 use Closure;
 use Illuminate\Contracts\View\View;
@@ -34,6 +34,6 @@ class button extends Component
      */
     public function render(): View|Closure|string
     {
-        return view('components.button');
+        return view('components.form.button');
     }
 }

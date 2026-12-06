@@ -1,4 +1,4 @@
-<div class="flex flex-row items-center justify-between py-4 w-full border-b border-solid border-gray-300">
+<div class="px-12 flex flex-row items-center justify-between py-4 w-full border-b border-solid border-gray-300">
     
     <div class="">
         <img class="w-24" src="{{ Vite::images($logo) }}" />
@@ -15,19 +15,19 @@
         >
         </x-form.input>
 
-        <x-button
+        <x-form.button
             type="button"
             variation="primary"
             size="small"
             icon="search"
             iconPosition="left"
         >
-        </x-button>
+        </x-form.button>
     </div>
 
     <div class="flex flex-row items-center space-x-0.5">
     
-        <x-button
+        <x-form.button
             class="flex md:hidden"
             type="button"
             variation="primary"
@@ -35,9 +35,9 @@
             icon="search"
             iconPosition="left"
         >
-        </x-button>    
+        </x-form.button>    
     
-        <x-button
+        <x-form.button
             type="button"
             variation="primary"
             size="small"
@@ -45,16 +45,16 @@
             iconPosition="left"
             text="Login"
         >
-        </x-button>
+        </x-form.button>
 
-        <x-button
+        <x-form.button
             type="button"
             variation="outline"
             size="small"
             icon="shopping_cart"
             iconPosition="left"
         >
-        </x-button>
+        </x-form.button>
     </div>
 
 </div>
