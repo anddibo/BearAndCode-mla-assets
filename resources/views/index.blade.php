@@ -1,6 +1,9 @@
 <x-layouts.base>
 
     <div class="container p-12 flex flex-col">
+
+        <x-cart></x-cart>
+
         <h1 class="text-title-5 font-bold">Product Name</h1>
 
         <x-bread-crumb :items="['Home', 'Products', 'Product Name']"></x-bread-crumb>
@@ -21,6 +24,8 @@
             </div>
 
         </div>
-    </div>    
 
+        <x-tabs></x-tabs>
+    </div>    
+ 
 </x-layouts.base>

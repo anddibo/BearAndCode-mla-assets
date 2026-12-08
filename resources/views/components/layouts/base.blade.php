@@ -22,6 +22,8 @@
             </x-header>
 
             {{ $slot }}
+
+            <x-footer></x-footer>
         </div>
         
     </body>

@@ -30,6 +30,7 @@
         </div>
 
         <x-form.button 
+            @click="$dispatch('open-cart')"
             class="mt-4"
             type="button" 
             variation="primary" 

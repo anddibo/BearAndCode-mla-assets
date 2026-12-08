@@ -48,6 +48,7 @@
         </x-form.button>
 
         <x-form.button
+            @click="$dispatch('open-cart')"
             type="button"
             variation="outline"
             size="small"
